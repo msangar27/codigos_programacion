@@ -2,7 +2,7 @@ package TEMA_6;
 
 import java.util.Scanner;
 
-public class Ej3_Sanchez_Mario {
+public class Ej03_Sanchez_Mario {
     public static void main(String[] args) {
 
         int i = 0, maximo, minimo;

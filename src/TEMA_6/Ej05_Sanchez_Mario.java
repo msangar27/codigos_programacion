@@ -2,7 +2,7 @@ package TEMA_6;
 
 import java.util.Scanner;
 
-public class Ej5_Sanchez_Mario {
+public class Ej05_Sanchez_Mario {
     public static void main(String[] args) {
 
         int[] numeros;

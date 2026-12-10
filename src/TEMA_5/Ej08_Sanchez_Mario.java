@@ -2,7 +2,7 @@ package TEMA_5;
 
 import java.util.Scanner;
 
-public class Ej8_Sanchez_Mario {
+public class Ej08_Sanchez_Mario {
     public static void main(String[] args) {
         int num = 0, i = 1, negativo = 0, positivo = 0;
         boolean neg = false;

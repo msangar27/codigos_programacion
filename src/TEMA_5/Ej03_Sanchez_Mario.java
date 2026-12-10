@@ -1,6 +1,6 @@
 package TEMA_5;
 
-public class Ej3_Sanchez_Mario {
+public class Ej03_Sanchez_Mario {
     public static void main(String[] args) {
 
         System.out.println("Los números pares del 1 al 200 son: ");

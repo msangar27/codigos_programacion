@@ -1,6 +1,6 @@
 package TEMA_5;
 
-public class Ej9_Sanchez_Mario {
+public class Ej09_Sanchez_Mario {
     public static void main(String[] args) {
         int suma = 0, producto = 1, i;
 

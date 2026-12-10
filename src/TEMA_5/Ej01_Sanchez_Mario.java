@@ -1,6 +1,6 @@
 package TEMA_5;
 
-public class Ej1_Sanchez_Mario {
+public class Ej01_Sanchez_Mario {
     public static void main(String[] args) {
 
         System.out.println("Los primeros 20 números naturales son: ");
